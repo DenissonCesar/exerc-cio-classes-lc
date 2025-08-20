@@ -1,0 +1,2 @@
+import personagem as p
+
